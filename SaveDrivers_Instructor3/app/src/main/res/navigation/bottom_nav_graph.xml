@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottom_nav_graph.xml"
+    app:startDestination="@id/calendarFragment">
+
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.calendar.CalendarFragment"
+        android:label="Calendar"
+        tools:layout="@layout/fragment_calendar"/>
+
+    <fragment
+        android:id="@+id/studentsFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.students.StudentsFragment"
+        android:label="Students"
+        tools:layout="@layout/fragment_students">
+        <action
+            android:id="@+id/action_studentsFragment_to_studentDetailFragment"
+            app:destination="@id/studentDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/checklistFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.instructions.InstructionsFragment"
+        android:label="Checklist"
+        tools:layout="@layout/fragment_instructions"/>
+
+    <fragment
+        android:id="@+id/instructionsFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.instructions.InstructionsFragment"
+        android:label="Instructions"
+        tools:layout="@layout/fragment_instructions"/>
+
+    <fragment
+        android:id="@+id/notificationsFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.notifications.NotificationsFragment"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notifications"/>
+
+    <fragment
+        android:id="@+id/studentDetailFragment"
+        android:name="net.savedrivers.savedrivers_instructor3.ui.students.StudentDetailFragment"
+        android:label="Student Detail"
+        tools:layout="@layout/fragment_student_detail"/>
+
+</navigation>
